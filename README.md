@@ -261,3 +261,13 @@ MIT License - See [LICENSE](LICENSE)
 ---
 
 **关键词 / Keywords**: 张雪峰, 张雪峰语录, 高考志愿填报, 专业选择, 高考咨询, 志愿填报指南, 高考专业推荐, 985 211 选择, 就业前景分析, 高考生家长必看, Zhang Xuefeng, gaokao, college application, major selection, career guidance, Chinese education
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [科研平权 · Personal Science](https://github.com/dongsheng123132/personal-science): 21 个在家就能做的实验：每页写清要什么、怎么做、坑在哪、怎么算做成，失败的也收。CC0，随便抄。
+- [论文配图 · paper-figure](https://github.com/dongsheng123132/paper-figure): 按目标期刊栏宽、字号、DPI 和格式排图，本地硬校验 34 项，再给一份能逐条改的清单。渲染与检查都在本机，论文数据不出设备。
+- [长文档一致性检查](https://github.com/dongsheng123132/doc-consistency): 离线检查编号、交叉引用、术语漂移和合稿遗漏。支持 Word、Markdown 与纯文本，发现附精确位置。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-gaokao-mentor-wisdom)。
