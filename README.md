@@ -1,6 +1,6 @@
 # 张雪峰语录大全 | 高考志愿填报指南 | 专业选择避坑指南
 
-**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 开源项目总览：[hequbing.com](https://www.hequbing.com/#p-gaokao-mentor-wisdom) · 全部仓库：[GitHub @dongsheng123132](https://github.com/dongsheng123132)
+**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 开源项目总览：[hequbing.com](https://www.hequbing.com/projects/gaokao-mentor-wisdom) · 全部仓库：[GitHub @dongsheng123132](https://github.com/dongsheng123132)
 
 [![语录数量](https://img.shields.io/badge/语录数量-105条-brightgreen)](data/zhangxuefeng/)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-可安装-brightgreen)](SKILL.md)
@@ -270,4 +270,3 @@ MIT License - See [LICENSE](LICENSE)
 - [论文配图 · paper-figure](https://github.com/dongsheng123132/paper-figure): 按目标期刊栏宽、字号、DPI 和格式排图，本地硬校验 34 项，再给一份能逐条改的清单。渲染与检查都在本机，论文数据不出设备。
 - [长文档一致性检查](https://github.com/dongsheng123132/doc-consistency): 离线检查编号、交叉引用、术语漂移和合稿遗漏。支持 Word、Markdown 与纯文本，发现附精确位置。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-gaokao-mentor-wisdom)。
