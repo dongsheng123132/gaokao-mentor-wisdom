@@ -1,6 +1,6 @@
 # 张雪峰语录大全 | 高考志愿填报指南 | 专业选择避坑指南
 
-**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 开源项目总览：[hequbing.com](https://www.hequbing.com/#works) · 全部仓库：[GitHub @dongsheng123132](https://github.com/dongsheng123132)
+**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 开源项目总览：[hequbing.com](https://www.hequbing.com/#p-gaokao-mentor-wisdom) · 全部仓库：[GitHub @dongsheng123132](https://github.com/dongsheng123132)
 
 [![语录数量](https://img.shields.io/badge/语录数量-105条-brightgreen)](data/zhangxuefeng/)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-可安装-brightgreen)](SKILL.md)
